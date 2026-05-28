@@ -1,0 +1,236 @@
+Create a premium, modern, visually stunning, fully responsive business website for a beauty salon using modern UI/UX principles. The website should look luxurious, elegant, feminine, trustworthy, and premium with smooth animations and interactive effects. The website must be mobile-friendly, SEO-friendly, fast-loading, and optimized for user experience.
+
+## Business Information
+
+**Business Name:** LikeMe Beauty Salon
+
+**Business Category:** Salon / Beauty Salon
+
+**Contact Number:** 09893918862
+
+**Address:** 136, near Aurbindo Hospital, Divya Vihar Colony, Jakhya, Indore, Madhya Pradesh 453555
+
+**Instagram:** (Keep a placeholder section and social icon. Add functionality so Instagram URL can be easily updated later.)
+
+**Reviews:** 46 Reviews - All 5 Stars
+
+---
+
+## Design Requirements
+
+Design a luxurious and visually attractive salon website with a premium salon aesthetic.
+
+### Color Scheme
+
+Use an amazing, elegant, beauty-salon-friendly color palette such as:
+
+* Soft blush pink
+* Rose gold accents
+* Elegant cream/ivory
+* White
+* Deep charcoal or dark brown for contrast
+* Soft beige gradients
+
+The website should feel premium, classy, feminine, and modern. Use gradients subtly for luxury feel. Avoid overly flashy or cheap-looking colors.
+
+### Typography / Fonts
+
+Use elegant and modern font pairings suitable for a premium beauty salon.
+
+Recommended font combinations:
+
+* Headings: Playfair Display / Cormorant Garamond / Cinzel
+* Body Text: Poppins / Montserrat / Lato
+
+Fonts should feel luxurious, stylish, readable, and professional.
+
+### Animations & Effects
+
+Add smooth premium animations throughout the website:
+
+* Smooth scroll animations
+* Fade-in sections on scroll
+* Hover effects on buttons and cards
+* Elegant image zoom effect
+* Floating glow effects
+* Soft transitions
+* Animated testimonials
+* Smooth loading animations
+* Parallax sections where appropriate
+* Interactive service cards
+* Luxury CTA button animations
+
+Animations should feel premium and smooth, not excessive.
+
+---
+
+## Website Structure
+
+Create a complete multi-section business website with the following sections:
+
+### 1. Hero Section
+
+Create a beautiful hero section with:
+
+* High-quality salon-themed background image or elegant beauty imagery
+* Attractive headline:
+  **"Enhance Your Beauty with Confidence"**
+* Subheadline about premium beauty care and salon services
+* Call-to-action buttons:
+
+  * Book Appointment
+  * Call Now
+* Contact number visible
+* Elegant animation effects
+
+### 2. About Us Section
+
+Include:
+
+* Introduction to LikeMe Beauty Salon
+* Premium salon experience
+* Skilled professionals
+* Hygienic environment
+* Personalized beauty care
+* Elegant visuals
+
+### 3. Services Section
+
+Create stylish service cards with icons/images and hover animations.
+
+Include common salon services such as:
+
+* Hair Styling
+* Hair Spa
+* Hair Coloring
+* Bridal Makeup
+* Party Makeup
+* Facial & Cleanup
+* Skin Treatment
+* Manicure & Pedicure
+* Waxing
+* Threading
+* Beauty Packages
+
+Each service card should have elegant hover animation.
+
+### 4. Why Choose Us
+
+Add premium feature cards with icons:
+
+* Professional Staff
+* Premium Products
+* Hygienic Environment
+* Affordable Pricing
+* Customer Satisfaction
+* 5-Star Rated Service
+
+### 5. Customer Reviews / Testimonials
+
+Create a beautiful animated testimonial section.
+
+Show:
+**⭐ 46 Reviews | ⭐⭐⭐⭐⭐ 5 Star Rating**
+
+Include attractive testimonial cards with slider/carousel animation.
+
+Generate realistic customer review placeholders.
+
+### 6. Gallery Section
+
+Create an elegant salon gallery with:
+
+* Beauty treatments
+* Makeup
+* Hair styling
+* Salon interior
+* Bridal makeover
+
+Use a modern grid layout with image hover effects and lightbox preview.
+
+### 7. Appointment / Contact Section
+
+Create a premium appointment/contact area with:
+
+* Click-to-call button
+* Appointment inquiry form
+* Name
+* Phone Number
+* Service Interested In
+* Message
+
+Display contact details:
+
+**Phone:** 09893918862
+
+**Address:** 136, near Aurbindo Hospital, Divya Vihar Colony, Jakhya, Indore, Madhya Pradesh 453555
+
+Embed a Google Map section.
+
+### 8. Instagram Section
+
+Create a stylish Instagram showcase section with:
+
+* Instagram icon
+* Placeholder for future profile
+* Beauty-themed social preview layout
+
+### 9. FAQ Section
+
+Add salon-related FAQs with accordion animation.
+
+Examples:
+
+* Do you offer bridal makeup?
+* Do I need an appointment?
+* Which beauty products do you use?
+* What are your timings?
+
+### 10. Footer
+
+Elegant footer with:
+
+* Logo
+* Contact details
+* Address
+* Quick links
+* Social media icons
+* Copyright
+
+---
+
+## Technical Requirements
+
+Build the website with:
+
+* Fully responsive design
+* Modern animations
+* Smooth scrolling
+* Fast performance
+* SEO optimization
+* Clean code structure
+* Reusable components
+* Mobile-first design
+* Sticky navigation bar
+* Back-to-top button
+* WhatsApp floating button
+* Click-to-call functionality
+* Optimized images
+* Accessibility best practices
+
+---
+
+## Extra Features
+
+Add premium modern website features:
+
+* Elegant loading animation
+* Sticky navbar with transparency effect
+* Animated counters
+* Scroll progress indicator
+* Soft glassmorphism where appropriate
+* Luxury hover interactions
+* Premium button styles
+* Subtle shadows and gradients
+
+The final website should look world-class, premium, elegant, and visually impressive like a high-end salon brand website. Make it visually beautiful enough to impress customers immediately and increase appointment bookings.

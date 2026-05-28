@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "fdd9PqCSNRYZIyxPIm0I8"
+uri = "file://artifacts/likeme-salon/src/assets/hero-bg.png"
+type = "image"
+title = "Hero background image"
+
+[[generated]]
+id = "M_WuoFczVoCxfT63Ah-Y7"
+uri = "file://artifacts/likeme-salon/src/assets/about-beautician.png"
+type = "image"
+title = "About us beautician image"
+
+[[generated]]
+id = "4XNwkavFFi8CX0iR4HDrG"
+uri = "file://artifacts/likeme-salon/src/assets/gallery-1.png"
+type = "image"
+title = "Gallery bridal makeup"
+
+[[generated]]
+id = "KFq-1cqTEHCTlRki7XxR1"
+uri = "file://artifacts/likeme-salon/src/assets/gallery-2.png"
+type = "image"
+title = "Gallery hair styling"
+
+[[generated]]
+id = "NTAx4rWQV6beVnRHp8wU-"
+uri = "file://artifacts/likeme-salon/src/assets/gallery-3.png"
+type = "image"
+title = "Gallery luxury facial"
+
+[[generated]]
+id = "7H9wf1PaVdZCfz68tcFap"
+uri = "file://artifacts/likeme-salon/src/assets/gallery-4.png"
+type = "image"
+title = "Gallery nail art"
+
+[[generated]]
+id = "Hfr8CjHXlwn-KTKXOIYVh"
+uri = "file://artifacts/likeme-salon/src/assets/gallery-5.png"
+type = "image"
+title = "Gallery hair color"
+
+[[generated]]
+id = "4BjQfIuq0IedLq1pb0O0R"
+uri = "file://artifacts/likeme-salon/src/assets/gallery-6.png"
+type = "image"
+title = "Gallery salon interior"
+
+[[generated]]
+id = "RX_eE5ieC8jN7yjkkgp0J"
+uri = "file://artifacts/likeme-salon/src/assets/insta-1.png"
+type = "image"
+title = "Instagram post 1"
+
+[[generated]]
+id = "DASl1yOQC7H2SNeIoQLE-"
+uri = "file://artifacts/likeme-salon/src/assets/insta-2.png"
+type = "image"
+title = "Instagram post 2"
