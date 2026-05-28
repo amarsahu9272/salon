@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "fdd9PqCSNRYZIyxPIm0I8"
@@ -60,3 +59,9 @@ id = "DASl1yOQC7H2SNeIoQLE-"
 uri = "file://artifacts/likeme-salon/src/assets/insta-2.png"
 type = "image"
 title = "Instagram post 2"
+
+[[outputs]]
+id = "RUdst19sVy03jK1pAi8dR"
+uri = "file://likeme-beauty-salon.zip"
+type = "unspecified"
+title = "LikeMe Beauty Salon — Hostinger Deployment Package"
